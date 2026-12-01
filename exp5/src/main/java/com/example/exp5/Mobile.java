@@ -1,6 +1,5 @@
 package com.example.exp5;
 
-
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
@@ -11,47 +10,48 @@ import jakarta.persistence.Table;
 @Table(name = "mobiles")
 public class Mobile {
 
-    @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    Long id;
+	@Id
+	@GeneratedValue(strategy = GenerationType.IDENTITY)
+	Long id;
 
-    String name;
-    String model;
-    String osystem;
+	String name;
+	String model;
+	String osystem;
 
-    public Mobile() {
-        // TODO Auto-generated constructor stub
-    }
+	public Mobile() {
+	}
 
-    public Long getId() {
-        return id;
-    }
+	public Long getId() {
+		return id;
+	}
 
-    public void setId(Long id) {
-        this.id = id;
-    }
+	public void setId(Long id) {
+		this.id = id;
+	}
 
-    public String getName() {
-        return name;
-    }
+	public String getName() {
+		return name;
+	}
 
-    public void setName(String name) {
-        this.name = name;
-    }
+	public void setName(String name) {
+		this.name = name;
+	}
 
-    public String getModel() {
-        return model;
-    }
+	public String getModel() {
+		return model;
+	}
 
-    public void setModel(String model) {
-        this.model = model;
-    }
+	public void setModel(String model) {
+		this.model = model;
+	}
 
-    public String getOsystem() {
-        return osystem;
-    }
+	public String getOsystem() {
+		return osystem;
+	}
 
-    public void setOsystem(String osystem) {
-        this.osystem = osystem;
-    }
+	public void setOsystem(String osystem) {
+		this.osystem = osystem;
+	}
+
+	
 }
